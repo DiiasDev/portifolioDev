@@ -14,6 +14,42 @@ export type ProjectItem = {
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "cidade-dorme",
+    title: "Cidade Dorme",
+    subtitle:
+      "Aplicação web mobile inspirada no jogo presencial para partidas fluidas entre amigos",
+    description:
+      "Aplicação web criada para digitalizar a dinâmica social do jogo Cidade Dorme com uma experiência fluida no celular, interface imersiva e regras claras em cada etapa da partida.",
+    problem:
+      "No formato presencial, o fluxo depende de mediação manual e pode causar confusão em ordem, sigilo de papéis e resolução de ações, reduzindo o ritmo do jogo.",
+    features: [
+      "Configuração completa da partida (jogadores, papéis, tempo e ordem)",
+      "Cadastro de jogadores com nome e avatar",
+      "Definição de ordem manual ou automática",
+      "Revelação de papéis em sigilo por jogador",
+      "Execução de ações noturnas, votação e eliminação por rodada",
+      "Condição de vitória com resultado final (cidade ou bandidos)",
+      "Persistência local com localStorage para manter estado sem backend",
+      "Suporte a PWA com manifest e service worker para experiência de app instalado",
+    ],
+    impact:
+      "Transforma uma brincadeira presencial em produto digital utilizável em qualquer encontro, combinando foco em UX mobile, regras centralizadas com POO e execução local sem custo de infraestrutura.",
+    stack: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS 4",
+      "Framer Motion",
+      "shadcn/ui",
+      "Radix UI",
+      "Lucide React",
+      "POO",
+      "localStorage",
+      "PWA",
+    ],
+    demoUrl: "https://cidade-dorme-six.vercel.app/",
+  },
+  {
     id: "colegio-viva",
     title: "Colégio Vivá",
     subtitle: "Site institucional com foco em captação de novos alunos",
